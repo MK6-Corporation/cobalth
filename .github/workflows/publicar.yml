@@ -1,0 +1,31 @@
+name: Publicar LP
+# Ao receber um zip num branch temporario, extrai so a pasta site/ para o main e apaga o branch temporario.
+on:
+  push:
+    branches-ignore: [main]
+    paths: ['*.zip']
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Extrair site/ do zip para o main
+        run: |
+          set -e
+          ZIP=$(ls *.zip | head -1)
+          mkdir -p /tmp/x
+          unzip -o -q "$ZIP" -d /tmp/x || true
+          test -f /tmp/x/site/index.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q main
+          cp -r /tmp/x/site/. .
+          touch .nojekyll
+          git add -A
+          git commit -q -m "LP Cobalth"
+          git push origin main
+          git push origin --delete "$GITHUB_REF_NAME"
