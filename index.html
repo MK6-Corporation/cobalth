@@ -1,0 +1,1278 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cobalth Turismo — Amazônia, Holanda e Sul da Itália: escolha seu próximo embarque</title>
+<meta name="description" content="Pacotes selecionados pela Cobalth Turismo: cruzeiro Grand Amazon Expedition, Holanda Florida com Bélgica e França e Sul da Itália com Malta. Escolha o seu e continue pelo WhatsApp.">
+<meta name="theme-color" content="#06102B">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Cobalth Turismo">
+<meta property="og:description" content="Escolha seu próximo embarque e continue pelo WhatsApp com um consultor da Cobalth Turismo.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1680451941570-a2105bfcec33?auto=format&fit=crop&w=1200&h=630&q=70">
+<link rel="icon" type="image/png" href="img/logo-cobalth.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"TravelAgency","name":"Cobalth Turismo","logo":"img/logo-cobalth.png","telephone":"+55 11 97196-2525"}
+</script>
+<style>
+:root{
+  --noite:#06102B; --noite-2:#0A1636; --noite-3:#122045; --linha:rgba(230,238,250,.10); --linha-2:rgba(230,238,250,.18);
+  --marfim:#F5F8FD; --marfim-txt:#EAF0FA; --muted:#A8B6CF; --muted-2:#7F8DAA;
+  --ouro:#1FA7E6; --ouro-2:#6CCBF5; --ouro-3:#1786C4;
+  --roxo:#2E3192;
+  --verde:#1FA855; --erro:#FF8A80;
+  --serif:"Outfit",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --sans:"Jost",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"DM Mono",ui-monospace,"SFMono-Regular",Consolas,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);color:var(--marfim-txt);background:var(--noite);line-height:1.55;font-size:16px;overflow-x:hidden}
+img{max-width:100%;display:block}
+button,input{font:inherit;color:inherit}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ouro);outline-offset:3px;border-radius:6px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--ouro);color:var(--noite);padding:8px 14px;border-radius:8px;z-index:50}
+.skip:focus{left:8px}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.kicker{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ouro);margin:0}
+.kicker i{display:block;width:34px;height:1px;background:var(--ouro)}
+
+/* ============ FAIXA CLARA COM A LOGO ============ */
+.band{background:var(--marfim);color:#16224A;position:relative;z-index:2;overflow-x:clip}
+.band .container{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:124px}
+.brand img{height:64px;width:auto}
+.band-right{display:flex;align-items:center;gap:22px}
+.band-codes{font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;color:#5A6788}
+.band-codes b{color:var(--roxo);font-weight:500}
+.band-cta{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.92rem;color:var(--roxo);background:transparent;border:1.5px solid var(--roxo);border-radius:999px;padding:9px 18px;cursor:pointer;transition:background .2s,color .2s}
+.band-cta:hover{background:var(--roxo);color:#fff}
+.flightline{position:absolute;left:0;right:0;bottom:0;height:2px;background:repeating-linear-gradient(90deg,var(--ouro-3) 0 8px,transparent 8px 16px);opacity:.75}
+.flightline svg{position:absolute;top:-9px;left:0;width:20px;height:20px;color:var(--ouro-3);animation:cruza 11s cubic-bezier(.45,0,.55,1) .3s infinite both}
+/* o avião cruza a faixa (≈4 s) e espera um pouco antes de passar de novo */
+@keyframes cruza{0%{transform:translateX(-30px)}38%,100%{transform:translateX(calc(100vw + 30px))}}
+
+/* ============ HERO + OFERTAS ============ */
+.hero{position:relative;z-index:2;padding:56px 0 80px;overflow-x:clip;
+  background:radial-gradient(900px 500px at 78% 0%,rgba(31,167,230,.10),transparent 60%),radial-gradient(700px 520px at 0% 100%,rgba(46,49,146,.22),transparent 65%)}
+.hero-top{display:grid;grid-template-columns:1.15fr .85fr;gap:24px 56px;align-items:end;margin-bottom:44px}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.3rem,5vw,4.1rem);line-height:1.02;letter-spacing:-.015em;margin:18px 0 16px}
+h1 em{font-style:normal;color:var(--ouro-2)}
+h1 .w{display:inline-block;opacity:0;transform:translateY(.45em);animation:sobe .8s var(--ease) forwards}
+@keyframes sobe{to{opacity:1;transform:none}}
+.sub{font-size:1.12rem;color:var(--muted);max-width:32em;margin:0}
+
+/* ---- cartão de embarque animado (topo) ---- */
+.bp-stage{position:relative;perspective:1300px;justify-self:end;width:100%;max-width:470px}
+.bp-stage::before{content:"";position:absolute;inset:-18% -14%;z-index:-1;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(31,167,230,.22),rgba(46,49,146,.18) 55%,transparent 75%);filter:blur(10px);animation:pulsa 6s ease-in-out infinite}
+@keyframes pulsa{50%{opacity:.6;transform:scale(.94)}}
+.bp-float{perspective:1000px;animation:bp-in 1.2s var(--ease) .35s both,flutua 7s ease-in-out 1.6s infinite}
+@keyframes bp-in{from{opacity:0;transform:translateY(60px) rotateX(28deg) rotateZ(6deg) scale(.92)}to{opacity:1;transform:none}}
+@keyframes flutua{50%{transform:translateY(-10px) rotateZ(-.6deg)}}
+/* inclinação 3D: --rx/--ry (graus), --tx/--ty (sombra) e --mx/--my (reflexo) vêm do JS conforme o mouse */
+.bpass{--rx:0deg;--ry:0deg;--tx:0;--ty:0;--mx:50%;--my:50%;display:block;position:relative;text-decoration:none;color:#0E1A3D;background:var(--marfim);border-radius:20px;
+  transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateY(var(--ry)) rotateZ(-2deg);transition:transform .7s var(--ease),box-shadow .7s var(--ease);
+  box-shadow:calc(var(--tx)*1px) calc(50px + var(--ty)*1px) 90px -40px rgba(0,0,0,.95),0 0 0 1px rgba(31,167,230,.3),inset 0 1px 0 #fff}
+.bpass:hover{box-shadow:calc(var(--tx)*1px) calc(60px + var(--ty)*1px) 100px -40px rgba(0,0,0,.95),0 0 0 1px rgba(31,167,230,.7),0 0 60px -10px rgba(31,167,230,.35)}
+.bpass.tilt{transition:transform .14s linear,box-shadow .14s linear}
+/* reflexo de luz que segue o mouse */
+.bpass::before{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .5s;
+  background:radial-gradient(circle at var(--mx) var(--my),rgba(255,255,255,.6),rgba(255,255,255,.12) 30%,transparent 55%);mix-blend-mode:overlay}
+.bpass.tilt::before{opacity:1}
+/* camadas em profundidade: rota e carimbo "saltam" do cartão quando ele inclina */
+.bp-body,.bp-foot{transform-style:preserve-3d}
+.bp-route{transform:translateZ(34px)}
+.bp-grid{transform:translateZ(16px)}
+.bpass::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.55) 48%,transparent 60%);background-size:250% 100%;background-position:120% 0;animation:brilho 7s ease-in-out 2s infinite;mix-blend-mode:soft-light}
+@keyframes brilho{0%,70%{background-position:120% 0}100%{background-position:-60% 0}}
+.bp-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;border-radius:20px 20px 0 0;
+  background:linear-gradient(100deg,#1C1F70,var(--roxo));font-family:var(--mono);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase}
+.bp-pill{background:var(--ouro);color:#0E1A3D;border-radius:7px;padding:6px 11px;font-weight:500}
+.bp-brand{color:var(--ouro-2)}
+.bp-body{padding:24px 24px 18px}
+.bp-route{display:grid;grid-template-columns:auto 1fr auto;align-items:start;gap:14px}
+.bp-code{display:block;font-family:var(--serif);font-weight:600;font-size:3.5rem;line-height:.9;letter-spacing:-.01em}
+.bp-city{display:block;margin-top:8px;font-family:var(--mono);font-size:.68rem;letter-spacing:.18em;color:#66749A;text-transform:uppercase}
+.bp-to{text-align:right}
+.bp-to .bp-code,.bp-to .bp-city{transition:opacity .35s,transform .35s var(--ease)}
+.bpass.troca .bp-to .bp-code{opacity:0;transform:translateY(-14px) rotateX(70deg)}
+.bpass.troca .bp-to .bp-city{opacity:0}
+.bp-line{position:relative;height:2px;margin-top:26px;background:repeating-linear-gradient(90deg,var(--ouro-3) 0 6px,transparent 6px 12px)}
+.bp-line svg{position:absolute;top:-10px;left:0;width:22px;height:22px;color:var(--roxo);animation:voa 3.4s ease-in-out infinite}
+@keyframes voa{0%{left:0;opacity:0}12%{opacity:1}85%{opacity:1}100%{left:calc(100% - 22px);opacity:0}}
+.bp-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;margin:24px 0 0}
+.bp-grid dt{font-family:var(--mono);font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:#7884A3;margin:0 0 4px}
+.bp-grid dd{margin:0;font-family:var(--mono);font-weight:500;font-size:.95rem;letter-spacing:.04em;text-transform:uppercase;transition:opacity .35s}
+.bpass.troca .bp-grid dd.v{opacity:0}
+.bp-status{display:inline-flex;align-items:center;gap:8px}
+.bp-status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--verde);box-shadow:0 0 0 0 rgba(31,168,85,.6);animation:pisca 1.8s ease-out infinite}
+@keyframes pisca{70%{box-shadow:0 0 0 8px rgba(31,168,85,0)}100%{box-shadow:0 0 0 0 rgba(31,168,85,0)}}
+.bp-cut{position:relative;height:0;margin:0 20px;border-top:2px dashed rgba(30,22,48,.18)}
+.bp-cut::before,.bp-cut::after{content:"";position:absolute;top:-12px;width:22px;height:22px;border-radius:50%;background:var(--noite)}
+.bp-cut::before{left:-31px}.bp-cut::after{right:-31px}
+.bp-foot{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 24px 22px}
+.bp-bar{position:relative;display:flex;align-items:stretch;height:54px;flex:1;max-width:260px;overflow:hidden}
+.bp-bar i{display:block;background:#0E1A3D;flex:0 0 auto}
+.bp-bar::after{content:"";position:absolute;left:-4px;right:-4px;height:2px;top:0;background:#E5484D;box-shadow:0 0 10px 2px rgba(229,72,77,.7);animation:laser 2.4s ease-in-out infinite alternate}
+@keyframes laser{from{top:2px}to{top:calc(100% - 4px)}}
+.bp-stamp{flex:0 0 auto;display:grid;place-items:center;text-align:center;font-family:var(--mono);font-weight:500;font-size:.82rem;letter-spacing:.16em;line-height:1.3;text-transform:uppercase;
+  color:var(--roxo);border:2px solid var(--roxo);border-radius:10px;padding:10px 14px;transform:translateZ(44px) rotate(-9deg);transition:background .25s,color .25s}
+.bpass:hover .bp-stamp,.bpass:focus-visible .bp-stamp{background:var(--roxo);color:#fff}
+.bp-stamp.bate{animation:carimba .55s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes carimba{from{opacity:0;transform:translateZ(44px) rotate(-24deg) scale(1.9)}to{opacity:1;transform:translateZ(44px) rotate(-9deg) scale(1)}}
+
+.ofertas{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.ocard{position:relative;display:flex;flex-direction:column;background:var(--noite-2);border:1px solid var(--linha);border-radius:18px;overflow:hidden;transition:border-color .3s,transform .4s var(--ease),box-shadow .4s}
+.ocard.rv.in:hover{transform:translateY(-6px);border-color:rgba(31,167,230,.45);box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
+.ocard-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--noite-3)}
+.ocard-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.02);transition:transform 1.4s var(--ease)}
+.ocard:hover .ocard-img img{transform:scale(1.1)}
+.ocard-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,16,43,.45) 0%,transparent 35%,transparent 60%,rgba(10,22,54,.9) 100%)}
+.ocard-tag{position:absolute;top:14px;left:14px;z-index:1;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:rgba(6,16,43,.5);backdrop-filter:blur(6px);border:1px solid rgba(245,248,253,.25);border-radius:999px;padding:5px 11px}
+.ocard-stamp{position:absolute;top:12px;right:14px;z-index:1;width:52px;height:52px;border:1.5px dashed rgba(245,248,253,.8);border-radius:50%;display:grid;place-items:center;font-family:var(--mono);font-size:.72rem;color:#fff;transform:rotate(-12deg)}
+.ocard-body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.ocard h2{font-family:var(--serif);font-weight:500;font-size:1.75rem;line-height:1.08;margin:0 0 12px}
+.ocard-meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 20px;padding:0;list-style:none;font-size:.92rem;color:var(--muted)}
+.ocard-meta li{display:flex;align-items:center;gap:7px}
+.ocard-meta svg{width:15px;height:15px;color:var(--ouro);flex:0 0 auto}
+.ocard-preco{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin:-6px 0 20px;color:var(--muted);font-size:.92rem}
+.ocard-preco strong{font-family:var(--serif);font-weight:600;font-size:1.9rem;line-height:1;color:var(--ouro-2)}
+.ocard-preco span{width:100%;font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ocard .btn{margin-top:auto;width:100%}
+.ocard.custom{border-style:dashed;border-color:var(--linha-2);background:transparent;justify-content:center}
+.ocard.custom .ocard-body{justify-content:center;padding:34px 26px}
+.ocard.custom .ico{width:58px;height:58px;border-radius:50%;border:1px solid var(--ouro);display:grid;place-items:center;color:var(--ouro);margin-bottom:18px}
+.ocard.custom .ico svg{width:26px;height:26px;animation:gira 14s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.ocard.custom p{color:var(--muted);margin:0 0 22px}
+/* em 2 colunas, o card "Outro destino" sozinho na linha vira uma faixa inteira */
+@media (min-width:681px) and (max-width:1180px){
+  .ocard.custom:nth-child(odd){grid-column:1/-1}
+  .ocard.custom:nth-child(odd) .ocard-body{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px 22px;padding:26px}
+  .ocard.custom:nth-child(odd) .ico{margin:0;grid-row:span 2}
+  .ocard.custom:nth-child(odd) p{margin:0;grid-column:2}
+  .ocard.custom:nth-child(odd) .btn{grid-column:3;grid-row:1/3;width:auto;margin:0}
+}
+
+/* ============ BOTÕES ============ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;padding:15px 26px;font-weight:600;font-size:1rem;cursor:pointer;text-decoration:none;min-height:52px;transition:transform .15s,background .2s,box-shadow .2s}
+.btn:active{transform:translateY(1px)}
+.btn-pri{background:var(--ouro);color:#03172B;box-shadow:0 10px 30px -12px rgba(31,167,230,.7)}
+.btn-pri:hover{background:var(--ouro-2)}
+.btn .arw{transition:transform .2s}
+.btn:hover .arw{transform:translateX(4px)}
+.btn-pri[disabled]{opacity:.6;cursor:wait}
+.btn-out{background:transparent;color:var(--marfim-txt);border:1px solid var(--linha-2)}
+.btn-out:hover{border-color:var(--ouro);color:var(--ouro-2)}
+.btn-sec{background:transparent;color:var(--muted);padding-left:6px;padding-right:6px}
+.btn-sec:hover{color:var(--marfim-txt)}
+.btn-wa{background:var(--verde);color:#fff;width:100%;font-size:1.06rem;box-shadow:0 12px 30px -12px rgba(31,168,85,.8)}
+.btn-wa:hover{background:#178A45}
+.btn-wa svg{width:22px;height:22px}
+
+/* ============ MODAL DO FORMULÁRIO ============ */
+.modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:28px}
+.modal.on{display:flex}
+.m-bg{position:absolute;inset:0;background:rgba(3,8,22,.78);backdrop-filter:blur(8px);animation:fade .3s ease both}
+@keyframes fade{from{opacity:0}}
+.m-panel{position:relative;width:min(1120px,100%);max-height:calc(100vh - 56px);display:grid;grid-template-columns:1fr 1fr;background:var(--noite-2);border:1px solid var(--linha);border-radius:22px;overflow:hidden;box-shadow:0 50px 120px -30px rgba(0,0,0,.9);animation:sobeM .45s var(--ease) both}
+@keyframes sobeM{from{opacity:0;transform:translateY(26px) scale(.985)}}
+.m-close{position:absolute;top:14px;right:14px;z-index:5;width:42px;height:42px;border-radius:50%;border:1px solid var(--linha-2);background:rgba(6,16,43,.6);backdrop-filter:blur(6px);color:var(--marfim-txt);font-size:1.3rem;line-height:1;cursor:pointer;display:grid;place-items:center;transition:border-color .2s,color .2s}
+.m-close:hover{border-color:var(--ouro);color:var(--ouro)}
+.m-info{overflow-y:auto;border-right:1px solid var(--linha);background:var(--noite);scrollbar-width:thin}
+.m-form{overflow-y:auto;display:flex;flex-direction:column}
+.m-info,.m-form{max-height:calc(100vh - 58px)}
+.mi-gal{display:grid;gap:6px;grid-template-columns:2fr 1fr}
+.mi-gal figure{position:relative;margin:0;overflow:hidden;min-height:120px}
+.mi-gal figure:first-child{grid-row:span 2;min-height:250px}
+.mi-gal figure:only-child{grid-column:1/-1}
+.mi-gal figure:first-child:nth-last-child(2){grid-row:auto}
+.mi-gal img{width:100%;height:100%;object-fit:cover}
+.mi-gal figcaption{position:absolute;left:10px;bottom:8px;font-size:.76rem;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.8)}
+.mi-body{padding:24px 28px 30px}
+.mi-body h2{font-family:var(--serif);font-weight:500;font-size:1.9rem;line-height:1.1;margin:10px 0 10px}
+.mi-body > p{margin:0;color:var(--muted)}
+.mi-meta{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;margin:20px 0 0;padding:0;list-style:none}
+.mi-meta li b{display:block;font-family:var(--mono);font-weight:400;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2)}
+.mi-more{margin-top:22px;border-top:1px solid var(--linha)}
+.mi-more summary{list-style:none;cursor:pointer;padding:14px 0;font-weight:500;color:var(--ouro-2);display:flex;justify-content:space-between;align-items:center}
+.mi-more summary::-webkit-details-marker{display:none}
+.mi-more summary::after{content:"+";font-size:1.3rem;transition:transform .25s}
+.mi-more[open] summary::after{transform:rotate(45deg)}
+.mi-sec{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2);margin:6px 0 0}
+.inclui{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px;padding:0;list-style:none}
+.inclui li{font-size:.86rem;border:1px solid var(--linha-2);padding:5px 12px;border-radius:999px}
+.inclui li::before{content:"✓ ";color:var(--ouro)}
+.inclui.nao li{color:var(--muted);border-style:dashed}
+.inclui.nao li::before{content:"✕ ";color:var(--muted-2)}
+.preco{margin-top:6px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.preco small{width:100%;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2)}
+.preco strong{font-family:var(--serif);font-weight:500;font-size:2.1rem;color:var(--ouro-2)}
+.preco span{color:var(--muted)}
+.aviso{font-size:.8rem;color:var(--muted-2);margin:12px 0 0;line-height:1.5}
+.mi-steps{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}
+.mi-steps li{display:flex;gap:12px;color:var(--muted)}
+.mi-steps b{font-family:var(--mono);color:var(--ouro);font-weight:400}
+
+/* cartão de embarque (formulário) */
+.pass{display:flex;flex-direction:column;flex:1}
+.pass-head{padding:22px 70px 18px 26px;border-bottom:1px dashed var(--linha-2)}
+.pass-top{display:flex;align-items:center;gap:14px}
+.pass-label{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted-2)}
+.pass-step{font-family:var(--mono);font-size:.9rem;color:var(--ouro);white-space:nowrap;margin-left:auto}
+.pass-head h3{margin:8px 0 0;font-family:var(--serif);font-weight:500;font-size:1.35rem;line-height:1.2}
+.segs{display:flex;gap:4px;margin-top:16px}
+.segs i{flex:1;height:3px;border-radius:2px;background:var(--linha-2);transition:background .35s}
+.segs i.on{background:var(--ouro)}
+.pass form{display:flex;flex-direction:column;flex:1}
+.f-body{padding:26px 26px 6px;flex:1;min-height:330px;overflow:hidden}
+.f-body h4{font-family:var(--serif);font-weight:500;font-size:1.6rem;line-height:1.18;margin:0 0 6px;outline:none}
+.hint{margin:0;color:var(--muted);font-size:.95rem}
+.req{color:var(--ouro)}
+.ref{margin-top:12px;font-size:.9rem;color:var(--muted)}
+.ref b{color:var(--ouro-2);font-weight:500}
+.opts{display:grid;gap:10px;margin-top:20px}
+.opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:transparent;border:1px solid var(--linha-2);border-radius:12px;padding:14px 16px;cursor:pointer;min-height:54px;color:var(--marfim-txt);transition:border-color .2s,background .2s,transform .12s}
+.opt .k{flex:0 0 auto;font-family:var(--mono);font-size:.75rem;width:26px;height:26px;border-radius:6px;display:grid;place-items:center;border:1px solid var(--linha-2);color:var(--muted)}
+.opt:hover{border-color:var(--ouro);background:rgba(31,167,230,.06)}
+.opt:active{transform:scale(.99)}
+.opt[aria-checked="true"]{border-color:var(--ouro);background:rgba(31,167,230,.12)}
+.opt[aria-checked="true"] .k{background:var(--ouro);border-color:var(--ouro);color:var(--noite)}
+.field{margin-top:18px}
+.field label{display:block;font-size:.9rem;margin-bottom:7px;color:var(--muted)}
+.field input[type=text],.field input[type=tel],.field input[type=email]{width:100%;border:1px solid var(--linha-2);border-radius:12px;padding:14px 16px;font-size:1rem;background:var(--noite);color:var(--marfim-txt);transition:border-color .2s,box-shadow .2s}
+.field input::placeholder{color:#66738F}
+.field input:focus{outline:none;border-color:var(--ouro);box-shadow:0 0 0 4px rgba(31,167,230,.15)}
+.field input[aria-invalid="true"]{border-color:var(--erro)}
+.check{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:.88rem;color:var(--muted);cursor:pointer}
+.check input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--ouro);flex:0 0 auto}
+.stepper{display:flex;align-items:center;justify-content:center;gap:28px;margin:30px 0 8px}
+.stepper button{width:56px;height:56px;border-radius:50%;border:1px solid var(--linha-2);background:transparent;font-size:1.6rem;cursor:pointer;color:var(--ouro);transition:border-color .2s,background .2s}
+.stepper button:hover{border-color:var(--ouro);background:rgba(31,167,230,.08)}
+.stepper output{font-family:var(--serif);font-size:3.6rem;min-width:2ch;text-align:center;line-height:1}
+.err{color:var(--erro);font-size:.9rem;min-height:1.4em;margin:12px 0 0}
+.f-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 26px 22px;position:sticky;bottom:0;z-index:3;background:var(--noite-2);box-shadow:0 -14px 22px -14px rgba(0,0,0,.55)}
+.pass-foot{display:flex;align-items:center;gap:8px;padding:14px 26px;border-top:1px solid var(--linha);font-size:.8rem;color:var(--muted-2)}
+.pass-foot svg{width:14px;height:14px;flex:0 0 auto}
+.barcode{margin-left:auto;height:18px;width:84px;flex:0 0 auto;opacity:.5;background:repeating-linear-gradient(90deg,var(--marfim-txt) 0 1px,transparent 1px 3px,var(--marfim-txt) 3px 5px,transparent 5px 6px,var(--marfim-txt) 6px 7px,transparent 7px 10px)}
+.slide{animation:entraD .4s var(--ease) both}
+.slide.back{animation-name:entraE}
+@keyframes entraD{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+@keyframes entraE{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+.ok{text-align:center;padding:6px 0 18px}
+.ok-ico{width:76px;height:76px;margin:6px auto 18px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--ouro);color:var(--ouro)}
+.ok-ico svg{width:34px;height:34px}
+.ok-ico path{stroke-dasharray:30;stroke-dashoffset:30;animation:risca .6s var(--ease) .2s forwards}
+@keyframes risca{to{stroke-dashoffset:0}}
+.ok p{color:var(--muted);margin:10px auto 24px;max-width:26em}
+.ok .small{font-size:.82rem;margin-top:16px;color:var(--muted-2)}
+.ok .small strong{font-family:var(--mono);color:var(--marfim-txt);font-weight:400}
+
+/* ============ MARQUEE ============ */
+.marquee{position:relative;z-index:2;border-block:1px solid var(--linha);overflow:hidden;padding:20px 0;background:var(--noite-2)}
+.marquee-track{display:flex;width:max-content;animation:rola 40s linear infinite}
+.marquee span{font-family:var(--serif);font-weight:500;font-size:clamp(1.6rem,3vw,2.4rem);white-space:nowrap;padding:0 22px}
+.marquee span:nth-child(4n+3){color:transparent;-webkit-text-stroke:1px var(--ouro)}
+.marquee .sep{font-style:normal;color:var(--ouro);font-size:1.1rem;padding:0}
+@keyframes rola{to{transform:translateX(-50%)}}
+
+/* ============ DESTINOS (galerias) ============ */
+section.block{position:relative;z-index:2;padding:96px 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+.head h2{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,4vw,3rem);line-height:1.05;margin:12px 0 0;max-width:16em}
+.head p{color:var(--muted);max-width:26em;margin:0}
+.dest{display:grid;gap:24px;grid-template-columns:repeat(3,1fr);align-items:start}
+.dcard{background:var(--noite-2);border:1px solid var(--linha);border-radius:18px;overflow:hidden;transition:border-color .3s,transform .4s var(--ease)}
+.dcard.rv.in:hover{border-color:var(--linha-2);transform:translateY(-4px)}
+.dcard:nth-child(2){margin-top:40px}
+.gal{position:relative;aspect-ratio:4/4.6;background:var(--noite-3)}
+.gal-track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.gal-track::-webkit-scrollbar{display:none}
+.gal-slide{position:relative;flex:0 0 100%;height:100%;scroll-snap-align:start;margin:0;overflow:hidden}
+.gal-slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 6s linear}
+.gal-slide.on img{transform:scale(1)}
+.gal-slide::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,16,43,.35) 0%,rgba(6,16,43,0) 26%,rgba(6,16,43,0) 62%,rgba(6,16,43,.85) 100%);pointer-events:none}
+.gal-slide figcaption{position:absolute;left:18px;bottom:16px;right:90px;z-index:1;font-size:.95rem;font-weight:500;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.gal-top{position:absolute;top:14px;left:16px;right:16px;display:flex;justify-content:space-between;z-index:2;font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;color:#fff;pointer-events:none;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.gal-arrows{position:absolute;right:12px;bottom:12px;z-index:2;display:flex;gap:6px}
+.gal-arrows button{width:40px;height:40px;border-radius:50%;border:1px solid rgba(245,248,253,.35);background:rgba(6,16,43,.45);backdrop-filter:blur(6px);color:#fff;cursor:pointer;font-size:1rem;display:grid;place-items:center;transition:background .2s,border-color .2s}
+.gal-arrows button:hover{background:var(--ouro);border-color:var(--ouro);color:#03172B}
+.dcard-body{padding:20px 22px 22px}
+.dcard-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.dcard-body h3{font-family:var(--serif);font-weight:500;font-size:2rem;line-height:1;margin:0}
+.dcard-body small{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ouro-2)}
+.dots{display:flex;gap:6px;margin:16px 0 0}
+.dots button{flex:1;height:3px;border:0;padding:0;border-radius:2px;background:var(--linha-2);cursor:pointer;position:relative}
+.dots button::before{content:"";position:absolute;inset:-10px 0}
+.dots button[aria-current="true"]{background:var(--ouro)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0;padding:0;list-style:none}
+.chips li{font-size:.8rem;color:var(--muted);border:1px solid var(--linha-2);border-radius:999px;padding:3px 10px}
+.dcard .btn{margin-top:18px;width:100%}
+
+/* ============ ITINERÁRIO ============ */
+.itin{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;position:relative}
+.itin::before{content:"";position:absolute;top:27px;left:28px;right:28px;height:1px;background:repeating-linear-gradient(90deg,var(--ouro) 0 6px,transparent 6px 12px);opacity:.6}
+.itin li{position:relative}
+.itin .dot{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--noite);border:1px solid var(--ouro);font-family:var(--mono);color:var(--ouro);position:relative}
+.itin h3{font-family:var(--serif);font-weight:500;font-size:1.45rem;margin:20px 0 6px}
+.itin p{color:var(--muted);margin:0;max-width:22em}
+
+/* ============ CTA FINAL ============ */
+.final{position:relative;z-index:2;text-align:center;padding:110px 0;overflow:hidden;border-top:1px solid var(--linha)}
+.final-bg{position:absolute;inset:0;z-index:-1;opacity:.28}
+.final-bg img{width:100%;height:100%;object-fit:cover}
+.final::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 80% at 50% 50%,rgba(6,16,43,.55),var(--noite) 85%)}
+.final h2{font-family:var(--serif);font-weight:500;font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.04;margin:14px auto 28px;max-width:14em}
+.final h2 em{color:var(--ouro-2)}
+.final-ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+footer{position:relative;z-index:2;background:var(--roxo);color:#E6ECFA;padding:26px 0;font-size:.85rem}
+footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
+footer small{opacity:.75}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.ofertas .rv:nth-child(2),.dest .rv:nth-child(2),.itin .rv:nth-child(2){transition-delay:.1s}
+.ofertas .rv:nth-child(3),.dest .rv:nth-child(3),.itin .rv:nth-child(3){transition-delay:.2s}
+.ofertas .rv:nth-child(4){transition-delay:.3s}
+
+/* ============ RESPONSIVO ============ */
+@media(max-width:1020px){
+  .hero-top{grid-template-columns:1fr;margin-bottom:40px}
+  .bp-stage{justify-self:center;max-width:440px;margin-top:18px}
+  .hero{padding:36px 0 60px}
+  .dest{grid-template-columns:repeat(2,1fr)}
+  .dcard:nth-child(2){margin-top:0}
+  .dcard:nth-child(3){grid-column:1/-1}
+  .dcard:nth-child(3) .gal{aspect-ratio:16/9}
+  /* modal vira tela cheia com rolagem única */
+  .modal{padding:0}
+  .m-panel{grid-template-columns:1fr;max-height:none;height:100%;border-radius:0;border:0;overflow-y:auto;display:block}
+  .m-info,.m-form{overflow:visible;max-height:none}
+  .m-info{border-right:0;border-bottom:1px solid var(--linha)}
+  .mi-gal figure:first-child{min-height:200px}
+  .mi-body{padding:20px 20px 8px}
+  .mi-body h2{font-size:1.6rem}
+  .m-close{position:fixed}
+  /* Avançar sempre visível no celular: barra fixa no rodapé da tela */
+  .m-panel{animation:fade .3s ease both;padding-bottom:84px}
+  .f-nav{position:fixed;left:0;right:0;bottom:0;z-index:6;padding:12px 18px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--linha)}
+  .f-body{min-height:0}
+}
+@media(max-width:720px){
+  .container{padding:0 18px}
+  .band .container{min-height:92px}
+  .brand img{height:42px}
+  .band-codes{display:none}
+  .band-cta{padding:8px 14px;font-size:.85rem}
+  h1{margin:14px 0 12px}
+  .sub{font-size:1.02rem}
+  .ofertas{grid-template-columns:1fr;gap:16px}
+  .ocard h2{font-size:1.5rem}
+  .f-body{padding:22px 18px 4px}.pass-head{padding:18px 64px 16px 18px}.pass-foot{padding:12px 18px}
+  .f-body h4{font-size:1.4rem}
+  .btn{padding:14px 20px}
+  section.block{padding:72px 0}
+  .dest{grid-template-columns:1fr;gap:18px}
+  .dcard:nth-child(3) .gal,.gal{aspect-ratio:4/3.9}
+  .dcard-body h3{font-size:1.7rem}
+  .itin{grid-template-columns:1fr;gap:26px}
+  .itin::before{display:none}
+  .itin li{display:grid;grid-template-columns:56px 1fr;gap:0 18px}
+  .itin li:not(:last-child)::after{content:"";position:absolute;left:27px;top:64px;bottom:-20px;width:1px;opacity:.6;background:repeating-linear-gradient(180deg,var(--ouro) 0 6px,transparent 6px 12px)}
+  .itin h3{margin:8px 0 4px}
+  .itin p{grid-column:2}
+  .final{padding:80px 0}
+  .mi-meta{grid-template-columns:1fr 1fr}
+  .bp-head{padding:12px 16px;font-size:.62rem;letter-spacing:.16em}
+  .bp-body{padding:20px 18px 14px}
+  .bp-code{font-size:2.7rem}
+  .bp-route{gap:10px}
+  .bp-line{margin-top:20px}
+  .bp-grid{gap:12px 14px;margin-top:18px}
+  .bp-grid dd{font-size:.84rem}
+  .bp-foot{padding:14px 18px 18px;gap:12px}
+  .bp-bar{height:44px}
+  .bp-cut{margin:0 16px}.bp-cut::before{left:-27px}.bp-cut::after{right:-27px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  h1 .w{opacity:1;transform:none}
+  .rv{opacity:1;transform:none}
+  .flightline svg{display:none}
+  .bp-line svg{left:calc(50% - 11px)}
+  .bp-bar::after{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#ofertas">Ir para as ofertas</a>
+
+<header class="band">
+  <div class="container">
+    <a class="brand" href="./" aria-label="Cobalth Turismo — início">
+      <img src="img/logo-cobalth.png" alt="Cobalth Turismo" width="1263" height="325">
+    </a>
+    <div class="band-right">
+      <span class="band-codes" aria-hidden="true" id="bandCodes"></span>
+      <button type="button" class="band-cta" data-open="sob-medida">Viagem sob medida <span aria-hidden="true">→</span></button>
+    </div>
+  </div>
+  <div class="flightline" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z" transform="rotate(90 12 12)"/></svg></div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="h1">
+    <div class="container">
+      <div class="hero-top">
+        <div>
+          <p class="kicker"><i></i>Embarques selecionados</p>
+          <h1 id="h1">Escolha seu <em>próximo embarque.</em></h1>
+          <p class="sub">Toque em “Quero ir” no pacote que combina com você, responda algumas perguntas rápidas e continue com um consultor da Cobalth Turismo pelo WhatsApp.</p>
+        </div>
+        <!-- cartão de embarque animado: alterna entre as OFERTAS e abre o formulário da oferta exibida -->
+        <div class="bp-stage" id="bpStage">
+          <div class="bp-float">
+            <a class="bpass" id="bpass" href="#ofertas">
+              <span class="bp-head"><span class="bp-pill">Cartão de embarque</span><span class="bp-brand">Cobalth</span></span>
+              <span class="bp-body" style="display:block">
+                <span class="bp-route">
+                  <span><span class="bp-code">GRU</span><span class="bp-city">São Paulo</span></span>
+                  <span class="bp-line" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z" transform="rotate(90 12 12)"/></svg></span>
+                  <span class="bp-to"><span class="bp-code" id="bpTo">—</span><span class="bp-city" id="bpCity">&nbsp;</span></span>
+                </span>
+                <dl class="bp-grid">
+                  <div><dt>Passageiro</dt><dd>Você</dd></div>
+                  <div><dt>Embarque</dt><dd class="v" id="bpData">—</dd></div>
+                  <div><dt>Duração</dt><dd class="v" id="bpNoites">—</dd></div>
+                  <div><dt>Status</dt><dd><span class="bp-status">Embarque aberto</span></dd></div>
+                </dl>
+              </span>
+              <span class="bp-cut" style="display:block" aria-hidden="true"></span>
+              <span class="bp-foot">
+                <span class="bp-bar" id="bpBar" aria-hidden="true"></span>
+                <span class="bp-stamp" id="bpStamp">Quero<br>ir →</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="ofertas" id="ofertas" aria-label="Ofertas disponíveis"></div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Amsterdam</span><span class="sep">✦</span><span>Keukenhof</span><span class="sep">✦</span><span>Bruges</span><span class="sep">✦</span><span>Paris</span><span class="sep">✦</span><span>Giverny</span><span class="sep">✦</span><span>Roma</span><span class="sep">✦</span><span>Matera</span><span class="sep">✦</span><span>Sicília</span><span class="sep">✦</span><span>Malta</span><span class="sep">✦</span><span>Amazônia</span><span class="sep">✦</span>
+      <span>Amsterdam</span><span class="sep">✦</span><span>Keukenhof</span><span class="sep">✦</span><span>Bruges</span><span class="sep">✦</span><span>Paris</span><span class="sep">✦</span><span>Giverny</span><span class="sep">✦</span><span>Roma</span><span class="sep">✦</span><span>Matera</span><span class="sep">✦</span><span>Sicília</span><span class="sep">✦</span><span>Malta</span><span class="sep">✦</span><span>Amazônia</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <section class="block" aria-labelledby="destH">
+    <div class="container">
+      <div class="head rv">
+        <div><p class="kicker"><i></i>Destinos em destaque</p><h2 id="destH">Holanda, Itália e Amazônia.</h2></div>
+        <p>Deslize as fotos e conheça um pouco de cada destino.</p>
+      </div>
+      <div class="dest" id="dest"></div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="comoH" style="padding-top:0">
+    <div class="container">
+      <div class="head rv"><div><p class="kicker"><i></i>Itinerário</p><h2 id="comoH">Do “quero ir” ao embarque.</h2></div></div>
+      <ol class="itin">
+        <li class="rv"><span class="dot">01</span><h3>Escolha o pacote</h3><p>Toque em “Quero ir” na oferta que combina com a sua viagem.</p></li>
+        <li class="rv"><span class="dot">02</span><h3>Faça o check-in</h3><p>Algumas perguntas rápidas, uma por vez, para o consultor já saber o que você precisa.</p></li>
+        <li class="rv"><span class="dot">03</span><h3>Continue pelo WhatsApp</h3><p>Confirme disponibilidade, condições e tire suas dúvidas direto com a Cobalth Turismo.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="final" aria-labelledby="finalH">
+    <div class="final-bg" aria-hidden="true"><img src="https://images.unsplash.com/photo-1680451941570-a2105bfcec33?auto=format&fit=crop&w=1600&h=700&q=60" alt="" loading="lazy" width="1600" height="700"></div>
+    <div class="container rv">
+      <p class="kicker" style="justify-content:center"><i></i>Última chamada<i></i></p>
+      <h2 id="finalH">Sua próxima viagem começa com <em>um “quero ir”.</em></h2>
+      <div class="final-ctas">
+        <a class="btn btn-pri" href="#ofertas">Ver ofertas <span class="arw" aria-hidden="true">→</span></a>
+        <button type="button" class="btn btn-out" data-open="sob-medida">Montar viagem sob medida</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <span>© <span id="ano"></span> Cobalth Turismo</span>
+    <small>Valores e disponibilidade sujeitos a alteração. Fotos: Unsplash.</small>
+  </div>
+</footer>
+
+<!-- ============ FORMULÁRIO (um por oferta, aberto pelo "Quero ir") ============ -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="m-bg" data-close></div>
+  <div class="m-panel" role="dialog" aria-modal="true" aria-labelledby="fTitleCtx">
+    <button type="button" class="m-close" data-close aria-label="Fechar formulário">✕</button>
+    <aside class="m-info" id="mInfo" aria-label="Detalhes do pacote"></aside>
+    <div class="m-form">
+      <div class="pass">
+        <div class="pass-head">
+          <div class="pass-top"><span class="pass-label">Cartão de embarque · Cobalth</span><span class="pass-step" id="fStep">01 / 09</span></div>
+          <h3 id="fTitleCtx">Viagem sob medida</h3>
+          <div class="segs" id="segs" role="progressbar" aria-label="Progresso do formulário" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+        </div>
+        <form id="f" novalidate>
+          <div class="sr-only" aria-hidden="true"><label>Empresa <input type="text" name="empresa" id="hp" tabindex="-1" autocomplete="off"></label></div>
+          <div class="f-body" id="fBody" aria-live="polite"></div>
+          <div class="f-nav" id="fNav">
+            <button type="button" class="btn btn-sec" id="fBack">← Voltar</button>
+            <button type="submit" class="btn btn-pri" id="fNext">Avançar</button>
+          </div>
+        </form>
+        <div class="pass-foot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Seus dados ficam só com a Cobalth Turismo, para este atendimento.</span><i class="barcode" aria-hidden="true"></i></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* =====================================================================
+   CONFIGURAÇÃO — edite somente este bloco
+   ===================================================================== */
+var CONFIG = {
+  EMPRESA: 'Cobalth Turismo',
+  // WhatsApp da agência: DDI + DDD + número, só dígitos. Ex.: '5511999999999'
+  WHATSAPP: '5511971962525', // atendimento Cobalth: (11) 97196-2525
+  // URL do Web App do Google Apps Script (ver LEIA-ME.md). Vazio = só guarda no navegador.
+  LEAD_ENDPOINT: 'https://script.google.com/macros/s/AKfycbwlWcFGvP9A-J0Ffs1puoqKV1nwxnygIZawXDI7WeDwRq8ziu7RuEOFiUkHAgfgmk08/exec', // Apps Script → planilha de leads da Cobalth
+  META_PIXEL_ID: '', // [[PENDENTE]] opcional
+  GA4_ID: ''         // [[PENDENTE]] opcional. Ex.: 'G-XXXXXXX'
+};
+
+/* =====================================================================
+   OFERTAS — cada uma vira um card na entrada da LP com o botão "Quero ir",
+   que abre o formulário próprio daquela oferta.
+   Link direto (para anúncios): index.html?oferta=<id>
+   ===================================================================== */
+var OFERTAS = [
+  /* MODELO — copie este bloco para criar uma nova oferta:
+  {
+    id: 'slug-da-oferta',                // link direto: ?oferta=slug-da-oferta
+    etiqueta: '',                        // selo curto no card
+    titulo: '',
+    subtitulo: '',                       // aparece só dentro do formulário
+    codigo: '',                          // código do aeroporto/porto no carimbo do card (ex.: 'MAO')
+    cidade: '',                          // cidade exibida na rota do topo
+    imagens: [],                         // [{src:'URL ou img/arquivo.webp', legenda:'', credito:''}] — 1ª vai no card
+    periodo: '',                         // → pergunta de disponibilidade
+    dataCurta: '',                       // data curta no cartão de embarque do topo (ex.: '05–13 MAI 2027')
+    noites: '', embarque: '', hospedagem: '',
+    inclui: [], naoInclui: [],
+    preco: '', precoLabel: '', parcelamento: '',   // → pergunta se cabe no orçamento (com valor de referência)
+    perguntarAereo: false,               // → "Precisa de passagem aérea até <embarque>?"
+    aviso: ''
+  },
+  */
+  {
+    id: 'amazonia-solimoes',
+    etiqueta: 'Cruzeiro fluvial · Amazônia',
+    titulo: 'Grand Amazon Expedition · Rio Solimões',
+    subtitulo: '3 noites a bordo do barco Grand Amazon Expedition pelo Rio Solimões, com embarque e desembarque em Manaus.',
+    codigo: 'MAO',
+    cidade: 'Manaus',
+    imagens: [
+      { src:'https://images.unsplash.com/photo-1769794305664-cfb57957246f?auto=format&fit=crop&w=900&h=600&q=70', legenda:'Rio no meio da floresta amazônica', credito:'Unsplash' },
+      { src:'https://images.unsplash.com/photo-1593069567131-53a0614dde1d?auto=format&fit=crop&w=600&h=450&q=70', legenda:'A floresta vista do alto', credito:'Unsplash' },
+      { src:'https://images.unsplash.com/photo-1610413310834-c677f3acf391?auto=format&fit=crop&w=600&h=450&q=70', legenda:'Margens do rio', credito:'Unsplash' }
+    ],
+    periodo: '8 a 11 de janeiro de 2027',
+    dataCurta: '08–11 JAN 2027',
+    noites: '3 noites',
+    embarque: 'Manaus (AM)',
+    hospedagem: 'Grand Amazon Expedition · Categoria Mandi',
+    inclui: ['3 noites a bordo do Grand Amazon Expedition, categoria Mandi', 'Embarque e desembarque em Manaus', 'Taxas inclusas no valor'],
+    naoInclui: [],
+    precoCard: '15x R$ 349', precoCardInfo: 'a partir de · por pessoa · taxas inclusas',
+    preco: '15x de R$ 349', precoLabel: 'A partir de · por pessoa · taxas inclusas', parcelamento: 'Cabine dupla · saídas toda sexta-feira',
+    perguntarAereo: true,
+    aviso: 'Valor a partir de, por pessoa em cabine dupla na categoria Mandi, com taxas inclusas (taxas de R$ 265 por pessoa). Saídas toda sexta-feira: consulte outras datas. Crianças: menores de 8 anos não embarcam; de 8 a 12 anos pagam tarifa de criança; a partir de 13 anos, tarifa de adulto. Pagamento em até 15x no cartão Visa ou Mastercard; boleto sob consulta. Valores e disponibilidade sujeitos a alteração sem aviso prévio.'
+  },
+  {
+    id: 'amazonia-rio-negro',
+    etiqueta: 'Cruzeiro fluvial · Amazônia',
+    titulo: 'Grand Amazon Expedition · Rio Negro',
+    subtitulo: '4 noites a bordo do barco Grand Amazon Expedition pelo Rio Negro, com embarque e desembarque em Manaus.',
+    codigo: 'MAO',
+    cidade: 'Manaus',
+    imagens: [
+      { src:'https://images.unsplash.com/photo-1769794254118-5094c4d1a773?auto=format&fit=crop&w=900&h=600&q=70', legenda:'A floresta refletida nas águas calmas', credito:'Unsplash' },
+      { src:'https://images.unsplash.com/photo-1610413341456-e283a1c6026f?auto=format&fit=crop&w=600&h=450&q=70', legenda:'Rio e floresta sob o céu da Amazônia', credito:'Unsplash' },
+      { src:'https://images.unsplash.com/photo-1700753618948-79f177a3b19e?auto=format&fit=crop&w=600&h=450&q=70', legenda:'Barco pelos rios da região', credito:'Unsplash' }
+    ],
+    periodo: '22 a 26 de março de 2027',
+    dataCurta: '22–26 MAR 2027',
+    noites: '4 noites',
+    embarque: 'Manaus (AM)',
+    hospedagem: 'Grand Amazon Expedition · Categoria Tambaqui',
+    inclui: ['4 noites a bordo do Grand Amazon Expedition, categoria Tambaqui', 'Embarque e desembarque em Manaus', 'Taxas inclusas no valor'],
+    naoInclui: [],
+    precoCard: '15x R$ 520', precoCardInfo: 'a partir de · por pessoa · taxas inclusas',
+    preco: '15x de R$ 520', precoLabel: 'A partir de · por pessoa · taxas inclusas', parcelamento: 'Cabine dupla · saídas toda segunda-feira',
+    perguntarAereo: true,
+    aviso: 'Valor a partir de, por pessoa em cabine dupla na categoria Tambaqui, com taxas inclusas (taxas de R$ 295 por pessoa). Saídas toda segunda-feira: consulte outras datas. Crianças: menores de 8 anos não embarcam; de 8 a 12 anos pagam tarifa de criança; a partir de 13 anos, tarifa de adulto. Pagamento em até 15x no cartão Visa ou Mastercard; boleto sob consulta. Valores e disponibilidade sujeitos a alteração sem aviso prévio.'
+  },
+  {
+    id: 'holanda-florida',
+    etiqueta: 'Grupo com guia · Europa',
+    titulo: 'Holanda Florida com Bélgica e França',
+    subtitulo: '15 dias por Amsterdam, Antuérpia, Bruxelas, Bruges, Gante, Reims, Versalhes, Giverny e Paris, em grupo com guia acompanhante desde o Brasil e seguro viagem incluso.',
+    codigo: 'AMS',
+    cidade: 'Amsterdam',
+    imagens: [
+      { src:'https://images.unsplash.com/photo-1680451941570-a2105bfcec33?auto=format&fit=crop&w=900&h=600&q=70', legenda:'Tulipas e moinho de vento na Holanda', credito:'Unsplash' },
+      { src:'https://images.unsplash.com/photo-1759512909680-aeb5e7c23671?auto=format&fit=crop&w=600&h=450&q=70', legenda:'Canais de Amsterdam', credito:'Unsplash' },
+      { src:'https://images.unsplash.com/photo-1509299349698-dd22323b5963?auto=format&fit=crop&w=600&h=450&q=70', legenda:'Torre Eiffel, Paris', credito:'Alexis Minchella / Unsplash' }
+    ],
+    periodo: '16 a 30 de abril de 2027',
+    dataCurta: '16–30 ABR 2027',
+    noites: '15 dias',
+    embarque: 'São Paulo (GRU)',
+    hospedagem: 'Hotéis com café da manhã',
+    inclui: [
+      'Bloqueio aéreo KLM saindo de São Paulo (GRU)',
+      'Hospedagem com café da manhã',
+      'Transfers',
+      'Guia acompanhante desde o Brasil',
+      'Tour panorâmico em Amsterdam e passeio pela Rota de Rembrandt',
+      'Tour panorâmico em Bruxelas',
+      'Visita ao Parque Keukenhof',
+      'Tour panorâmico em Paris: Torre Eiffel, Catedral de Notre-Dame, Arco do Triunfo e Praça da Concórdia',
+      'Visita aos jardins de Claude Monet, em Giverny',
+      'Seguro viagem Protect Travel, com cobertura de até R$ 45 mil'
+    ],
+    naoInclui: [],
+    precoCard: '15x R$ 2.323', precoCardInfo: 'sem juros · total R$ 34.845 por pessoa',
+    preco: 'R$ 34.845', precoLabel: 'A partir de · por pessoa · taxas inclusas', parcelamento: 'ou 15x de R$ 2.323 sem juros',
+    perguntarAereo: false,
+    aviso: 'Valor a partir de, por pessoa em base dupla, com taxas inclusas. Até 15x sem juros no cartão ou 1+14 no boleto pré-pago (sem consulta ao SPC/Serasa); 7% de desconto à vista. O cliente escolhe um brinde: mala de bordo personalizada ou kit viagem. Sujeito a alteração e disponibilidade.'
+  },
+  {
+    id: 'sul-da-italia',
+    etiqueta: 'Grupo com guia · Europa',
+    titulo: 'Sul da Itália com Sicília, Puglia e Malta',
+    subtitulo: '15 dias de Roma a Malta, passando por Puglia, Matera, Taormina, Siracusa, Agrigento e Palermo, em grupo com guia acompanhante desde o Brasil e seguro viagem incluso.',
+    codigo: 'ROM',
+    cidade: 'Roma',
+    imagens: [
+      { src:'https://images.unsplash.com/photo-1779816567549-fa98e996011f?auto=format&fit=crop&w=900&h=600&q=70', legenda:'Casas trulli de Alberobello', credito:'Unsplash' },
+      { src:'https://images.unsplash.com/photo-1762457556450-365eb6ee21d8?auto=format&fit=crop&w=600&h=450&q=70', legenda:'Litoral de Taormina, Sicília', credito:'Unsplash' },
+      { src:'https://images.unsplash.com/photo-1669294841689-0ceb34ad40c1?auto=format&fit=crop&w=600&h=450&q=70', legenda:'Varandas de Valletta, Malta', credito:'Unsplash' }
+    ],
+    periodo: '2 a 16 de maio de 2027',
+    dataCurta: '02–16 MAI 2027',
+    noites: '15 dias',
+    embarque: 'São Paulo (GRU)',
+    hospedagem: 'Hotéis com café da manhã',
+    inclui: [
+      'Bloqueio aéreo ITA Airways saindo de São Paulo (GRU)',
+      'Hospedagem com café da manhã',
+      'Transfers',
+      'Guia acompanhante desde o Brasil',
+      'Visita ao Vale dos Templos, em Agrigento',
+      'Passeio a Taormina e visita a Matera',
+      'Tour pelas cidades barrocas: Ragusa e Siracusa',
+      'Casas trulli de Alberobello (Patrimônio da UNESCO)',
+      'Encantos de Malta: Valletta e Malta Experience',
+      'Seguro viagem Protect Travel, com cobertura de até R$ 35 mil'
+    ],
+    naoInclui: [],
+    precoCard: '15x R$ 2.443', precoCardInfo: 'sem juros · total R$ 36.645 por pessoa',
+    preco: 'R$ 36.645', precoLabel: 'A partir de · por pessoa · taxas inclusas', parcelamento: 'ou 15x de R$ 2.443 sem juros',
+    perguntarAereo: false,
+    aviso: 'Roteiro: Roma, Termoli, Monte Sant’Angelo, San Giovanni Rotondo, Bari, Taranto, Brindisi, Alberobello, Matera, Salerno, Paola, Messina, Taormina, Noto, Siracusa, Agrigento, Marsala, Erice, Palermo, Monreale, Pozzallo, Malta, Gozo e Vittoriosa. Valor a partir de, por pessoa em base dupla, com taxas inclusas. Até 15x sem juros no cartão ou 1+14 no boleto pré-pago (sem consulta ao SPC/Serasa); 7% de desconto à vista. O cliente escolhe um brinde: mala de bordo personalizada ou kit viagem. Sujeito a alteração e disponibilidade.'
+  }
+];
+
+/* Formulário genérico (card "Outro destino?" e botões "Viagem sob medida") */
+var SOB_MEDIDA = {
+  id: 'sob-medida',
+  titulo: 'Viagem sob medida',
+  subtitulo: 'Conte para onde quer ir, quando e com quem. Um consultor da Cobalth Turismo monta o roteiro com você.',
+  imagens: [
+    { src:'https://images.unsplash.com/photo-1509299349698-dd22323b5963?auto=format&fit=crop&w=900&h=700&q=70', legenda:'Paris' },
+    { src:'https://images.unsplash.com/photo-1548780416-f23a4186ceb9?auto=format&fit=crop&w=500&h=400&q=70', legenda:'Malta' },
+    { src:'https://images.unsplash.com/photo-1769794305664-cfb57957246f?auto=format&fit=crop&w=500&h=400&q=70', legenda:'Amazônia' }
+  ]
+};
+
+/* =====================================================================
+   DESTINOS EM DESTAQUE — galerias de fotos (seção abaixo das ofertas).
+   botao: true → mostra "Quero ir" e abre o formulário sob medida com o destino preenchido.
+   ===================================================================== */
+var DESTAQUES = [
+  { nome:'Holanda', pais:'Holanda', regiao:'Amsterdam · Keukenhof', iata:'AMS', botao:false, fotos:[
+    { foto:'photo-1680451941570-a2105bfcec33', legenda:'Tulipas e moinho de vento', credito:'Unsplash' },
+    { foto:'photo-1655991056850-242c90b89d20', legenda:'Jardins de Keukenhof', credito:'Unsplash' },
+    { foto:'photo-1584003564911-a7a321c84e1c', legenda:'Bicicletas sobre os canais', credito:'Unsplash' },
+    { foto:'photo-1759512909680-aeb5e7c23671', legenda:'Canais de Amsterdam', credito:'Unsplash' }
+  ]},
+  { nome:'Sul da Itália', pais:'Itália', regiao:'Puglia · Sicília · Malta', iata:'ROM', botao:false, fotos:[
+    { foto:'photo-1779816567549-fa98e996011f', legenda:'Trulli de Alberobello', credito:'Unsplash' },
+    { foto:'photo-1762457556450-365eb6ee21d8', legenda:'Taormina, na Sicília', credito:'Unsplash' },
+    { foto:'photo-1669294841689-0ceb34ad40c1', legenda:'Valletta, em Malta', credito:'Unsplash' },
+    { foto:'photo-1680454769878-df8352778988', legenda:'Telhados de Alberobello', credito:'Unsplash' }
+  ]},
+  { nome:'Amazônia', pais:'Brasil', regiao:'Rio Negro · Solimões', iata:'MAO', botao:false, fotos:[
+    { foto:'photo-1769794305664-cfb57957246f', legenda:'Rio no meio da floresta', credito:'Unsplash' },
+    { foto:'photo-1593069567131-53a0614dde1d', legenda:'A floresta vista do alto', credito:'Unsplash' },
+    { foto:'photo-1769794254118-5094c4d1a773', legenda:'Reflexos nas águas calmas', credito:'Unsplash' },
+    { foto:'photo-1700753618948-79f177a3b19e', legenda:'De barco pelos rios', credito:'Unsplash' }
+  ]}
+];
+
+/* ===================================================================== */
+(function(){
+'use strict';
+var $ = function(s,c){return (c||document).querySelector(s)};
+var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function store(k,v){try{ if(v===undefined) return JSON.parse(localStorage.getItem(k)||'null'); localStorage.setItem(k,JSON.stringify(v)); }catch(e){return null}}
+function track(meta, ga, params){
+  try{ if(window.fbq && meta) fbq('track', meta, params||{}); }catch(e){}
+  try{ if(window.gtag && ga) gtag('event', ga, params||{}); }catch(e){}
+  try{ (window.dataLayer=window.dataLayer||[]).push(Object.assign({event:ga},params||{})); }catch(e){}
+}
+var ICO = {
+  cal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+  moon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>',
+  pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>',
+  compass:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>'
+};
+$('#ano').textContent = new Date().getFullYear();
+
+/* ---------- tracking (só carrega com IDs configurados) ---------- */
+if(CONFIG.META_PIXEL_ID){
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', CONFIG.META_PIXEL_ID); fbq('track','PageView');
+}
+if(CONFIG.GA4_ID){
+  var g=document.createElement('script'); g.async=true; g.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(CONFIG.GA4_ID); document.head.appendChild(g);
+  window.dataLayer=window.dataLayer||[]; window.gtag=function(){dataLayer.push(arguments)}; gtag('js',new Date()); gtag('config',CONFIG.GA4_ID);
+}
+
+var params0 = new URLSearchParams(location.search); // UTMs da chegada
+function findOffer(id){
+  id=(id||'').toLowerCase(); if(id===SOB_MEDIDA.id) return SOB_MEDIDA;
+  for(var i=0;i<OFERTAS.length;i++) if(OFERTAS[i].id.toLowerCase()===id) return OFERTAS[i];
+  return null;
+}
+
+/* ---------- cards de oferta na entrada ---------- */
+(function(){
+  var h = OFERTAS.map(function(o){
+    var img=(o.imagens&&o.imagens[0])||{};
+    var meta=[[ICO.cal,o.periodo],[ICO.moon,o.noites],[ICO.pin,o.embarque?'Saída: '+o.embarque:'']].filter(function(m){return m[1]});
+    return '<article class="ocard rv" aria-labelledby="oc-'+esc(o.id)+'">'+
+      '<div class="ocard-img">'+(img.src?'<img src="'+esc(img.src)+'" alt="'+esc(img.legenda||o.titulo)+'" width="800" height="500" fetchpriority="high">':'')+
+        (o.etiqueta?'<span class="ocard-tag">'+esc(o.etiqueta)+'</span>':'')+(o.codigo?'<span class="ocard-stamp" aria-hidden="true">'+esc(o.codigo)+'</span>':'')+'</div>'+
+      '<div class="ocard-body"><h2 id="oc-'+esc(o.id)+'">'+esc(o.titulo)+'</h2>'+
+        (meta.length?'<ul class="ocard-meta">'+meta.map(function(m){return '<li>'+m[0]+esc(m[1])+'</li>'}).join('')+'</ul>':'')+
+        (o.precoCard?'<p class="ocard-preco"><strong>'+esc(o.precoCard)+'</strong><span>'+esc(o.precoCardInfo||'')+'</span></p>':'')+
+        '<button type="button" class="btn btn-pri" data-open="'+esc(o.id)+'" aria-label="Quero ir: '+esc(o.titulo)+'">Quero ir <span class="arw" aria-hidden="true">→</span></button>'+
+      '</div></article>';
+  }).join('');
+  h += '<article class="ocard custom rv" aria-labelledby="oc-custom"><div class="ocard-body"><span class="ico">'+ICO.compass+'</span>'+
+       '<h2 id="oc-custom">Outro destino em mente?</h2><p>Conte para onde quer ir e quando. A Cobalth monta a viagem sob medida com você.</p>'+
+       '<button type="button" class="btn btn-out" data-open="sob-medida">Planejar minha viagem <span class="arw" aria-hidden="true">→</span></button></div></article>';
+  $('#ofertas').innerHTML = h;
+  var codes = OFERTAS.filter(function(o){return o.codigo}).map(function(o){return o.codigo});
+  $('#bandCodes').innerHTML = '<b>GRU</b> → '+esc(codes.concat(['CDG','MLA']).filter(function(c,i,a){return a.indexOf(c)===i}).slice(0,5).join(' · '));
+})();
+
+/* ---------- destinos em destaque (galerias) ---------- */
+(function(){
+  var box=$('#dest'); if(!box) return;
+  function src(f,w,h){ return /^(img\/|https?:)/.test(f) ? f : 'https://images.unsplash.com/'+f+'?auto=format&fit=crop&w='+w+'&h='+h+'&q=70'; }
+  box.innerHTML = DESTAQUES.map(function(d,di){
+    var n=d.fotos.length;
+    return '<article class="dcard rv" aria-labelledby="dn'+di+'">'+
+      '<div class="gal" role="region" aria-roledescription="carrossel" aria-label="Fotos de '+esc(d.nome)+'">'+
+        '<div class="gal-track" tabindex="0">'+
+        d.fotos.map(function(f,i){
+          return '<figure class="gal-slide'+(i===0?' on':'')+'" role="group" aria-roledescription="foto" aria-label="'+(i+1)+' de '+n+'">'+
+            '<img src="'+esc(src(f.foto,720,820))+'" srcset="'+esc(src(f.foto,480,550))+' 480w, '+esc(src(f.foto,720,820))+' 720w, '+esc(src(f.foto,1100,1250))+' 1100w" sizes="(max-width:720px) 92vw, (max-width:1020px) 46vw, 380px" alt="'+esc(f.legenda+' — '+d.nome)+'" width="720" height="820" loading="lazy" title="Foto: '+esc(f.credito||'')+' / Unsplash">'+
+            '<figcaption>'+esc(f.legenda)+'</figcaption></figure>';
+        }).join('')+
+        '</div>'+
+        '<div class="gal-top" aria-hidden="true"><span>'+esc(d.iata)+'</span><span class="gal-count">01 / '+('0'+n).slice(-2)+'</span></div>'+
+        (n>1?'<div class="gal-arrows"><button type="button" data-g="-1" aria-label="Foto anterior de '+esc(d.nome)+'">←</button><button type="button" data-g="1" aria-label="Próxima foto de '+esc(d.nome)+'">→</button></div>':'')+
+      '</div>'+
+      '<div class="dcard-body">'+
+        '<div class="dcard-row"><h3 id="dn'+di+'">'+esc(d.nome)+'</h3><small>'+esc(d.regiao)+'</small></div>'+
+        (n>1?'<div class="dots">'+d.fotos.map(function(f,i){return '<button type="button" aria-label="Ver foto '+(i+1)+': '+esc(f.legenda)+'"'+(i===0?' aria-current="true"':'')+'></button>'}).join('')+'</div>':'')+
+        '<ul class="chips" aria-label="Destaques de '+esc(d.nome)+'">'+d.fotos.map(function(f){return '<li>'+esc(f.legenda)+'</li>'}).join('')+'</ul>'+
+        (d.botao?'<button type="button" class="btn btn-pri" data-open="sob-medida" data-dest="'+esc(d.nome+', '+d.pais)+'">Quero ir <span class="arw" aria-hidden="true">→</span></button>':'')+
+      '</div></article>';
+  }).join('');
+
+  $$('.dcard',box).forEach(function(card,ci){
+    var track=$('.gal-track',card), slides=$$('.gal-slide',card), dots=$$('.dots button',card), count=$('.gal-count',card), n=slides.length, cur=0, hold=false, vis=false;
+    function go(i){ cur=(i+n)%n; track.scrollTo({left:cur*track.clientWidth, behavior:reduce?'auto':'smooth'}); }
+    function sync(){
+      var i=Math.round(track.scrollLeft/Math.max(1,track.clientWidth)); cur=i;
+      slides.forEach(function(s,k){ s.classList.toggle('on',k===i); });
+      dots.forEach(function(b,k){ if(k===i) b.setAttribute('aria-current','true'); else b.removeAttribute('aria-current'); });
+      if(count) count.textContent=('0'+(i+1)).slice(-2)+' / '+('0'+n).slice(-2);
+    }
+    var t; track.addEventListener('scroll',function(){ clearTimeout(t); t=setTimeout(sync,60); },{passive:true});
+    $$('[data-g]',card).forEach(function(b){ b.addEventListener('click',function(){ go(cur+(+b.getAttribute('data-g'))); }); });
+    dots.forEach(function(b,k){ b.addEventListener('click',function(){ go(k); }); });
+    track.addEventListener('keydown',function(e){ if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)} if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)} });
+    ['mouseenter','focusin','touchstart'].forEach(function(ev){ card.addEventListener(ev,function(){hold=true},{passive:true}); });
+    ['mouseleave','focusout'].forEach(function(ev){ card.addEventListener(ev,function(){hold=false}); });
+    if(!reduce && n>1 && 'IntersectionObserver' in window){
+      new IntersectionObserver(function(en){ vis=en[0].isIntersecting; },{threshold:.5}).observe(card);
+      setTimeout(function(){ setInterval(function(){ if(vis && !hold && !document.hidden && !modalOpen) go(cur+1); },5200); }, ci*1700);
+    }
+  });
+})();
+
+/* ---------- título palavra a palavra ---------- */
+(function(){
+  if(reduce) return;
+  var d=0;
+  (function wrap(node){
+    Array.prototype.slice.call(node.childNodes).forEach(function(n){
+      if(n.nodeType===3){
+        var frag=document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(function(p){
+          if(!p) return;
+          if(/^\s+$/.test(p)){ frag.appendChild(document.createTextNode(p)); return; }
+          var s=document.createElement('span'); s.className='w'; s.textContent=p; s.style.animationDelay=(0.15+d*0.07)+'s'; d++; frag.appendChild(s);
+        });
+        n.parentNode.replaceChild(frag,n);
+      } else if(n.nodeType===1) wrap(n);
+    });
+  })($('#h1'));
+})();
+
+/* ---------- cartão de embarque do topo: alterna entre as ofertas ---------- */
+(function(){
+  var bp=$('#bpass'), stage=$('#bpStage'); if(!bp) return;
+  var L=OFERTAS.filter(function(o){return o.codigo});
+  if(!L.length){ stage.style.display='none'; return; }
+  // código de barras decorativo (padrão fixo)
+  var p='2131412211314121231142113121413121122314', h='';
+  for(var k=0;k<p.length;k++) h+='<i style="width:'+(p[k]==='4'?5:p[k]==='3'?3.5:p[k]==='2'?2.2:1.2)+'px;margin-right:'+(k%3===0?3:2)+'px"></i>';
+  $('#bpBar').innerHTML=h;
+  var stamp=$('#bpStamp');
+  function set(o){
+    $('#bpTo').textContent=o.codigo; $('#bpCity').textContent=o.cidade||'';
+    $('#bpData').textContent=o.dataCurta||o.periodo||'A combinar';
+    $('#bpNoites').textContent=o.noites||'—';
+    bp.setAttribute('data-open',o.id); bp.setAttribute('href','?oferta='+encodeURIComponent(o.id));
+    bp.setAttribute('aria-label','Cartão de embarque para '+(o.cidade||o.titulo)+': abrir o formulário de '+o.titulo);
+  }
+  function carimbo(){ stamp.classList.remove('bate'); void stamp.offsetWidth; stamp.classList.add('bate'); }
+  var i=0; set(L[0]);
+  if(reduce) return;
+  setTimeout(carimbo,1300);
+  // pausa a troca enquanto a pessoa está com o mouse/foco no cartão (o clique abre o que ela vê)
+  var parado=false;
+  bp.addEventListener('mouseenter',function(){parado=true}); bp.addEventListener('mouseleave',function(){parado=false});
+  bp.addEventListener('focus',function(){parado=true}); bp.addEventListener('blur',function(){parado=false});
+  if(L.length>1) setInterval(function(){
+    if(parado || document.hidden) return;
+    i=(i+1)%L.length; bp.classList.add('troca');
+    setTimeout(function(){ set(L[i]); bp.classList.remove('troca'); carimbo(); },380);
+  },5200);
+  // inclinação 3D acompanhando o mouse (só em telas com mouse)
+  if(window.matchMedia && matchMedia('(hover:hover) and (pointer:fine)').matches){
+    var raf=0, ev=null;
+    function tilt(){
+      raf=0; var r=bp.getBoundingClientRect();
+      var x=Math.max(-.5,Math.min(.5,(ev.clientX-r.left)/r.width-.5)), y=Math.max(-.5,Math.min(.5,(ev.clientY-r.top)/r.height-.5));
+      var s=bp.style;
+      s.setProperty('--ry',(x*22).toFixed(2)+'deg'); s.setProperty('--rx',(-y*16).toFixed(2)+'deg');   // até ±11° / ±8°
+      s.setProperty('--tx',(-x*40).toFixed(1)); s.setProperty('--ty',(-y*30).toFixed(1));              // sombra vai para o lado oposto
+      s.setProperty('--mx',((x+.5)*100).toFixed(1)+'%'); s.setProperty('--my',((y+.5)*100).toFixed(1)+'%');
+    }
+    stage.addEventListener('pointerenter',function(){ bp.classList.add('tilt'); });
+    stage.addEventListener('pointermove',function(e){ ev=e; if(!raf) raf=requestAnimationFrame(tilt); });
+    stage.addEventListener('pointerleave',function(){
+      if(raf){cancelAnimationFrame(raf);raf=0}
+      bp.classList.remove('tilt');
+      ['--rx','--ry'].forEach(function(k){bp.style.setProperty(k,'0deg')}); ['--tx','--ty'].forEach(function(k){bp.style.setProperty(k,'0')});
+    });
+  }
+})();
+
+/* ---------- reveal ao rolar ---------- */
+(function(){
+  var els=$$('.rv');
+  if(reduce || !('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in')}); return; }
+  var io=new IntersectionObserver(function(en){ en.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target); } }); },{rootMargin:'0px 0px -8% 0px',threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+})();
+
+/* =====================================================================
+   FORMULÁRIO
+   ===================================================================== */
+var Q = {
+  destino:{type:'text',title:'Para onde você quer viajar?',label:'Destino',field:'Destino',ph:'Ex.: Europa, Maldivas, Gramado…',hint:'Pode ser um destino, um país ou só uma ideia.'},
+  quando:{type:'text',title:'Quando pretende viajar?',label:'Período da viagem',field:'Data ou período',ph:'Ex.: julho de 2027, 10 a 20 de março…',hint:'Pode ser a data exata ou um período aproximado.'},
+  datas:{type:'choice',title:'',label:'Disponibilidade nas datas',opts:[['sim','Sim, tenho disponibilidade'],['confirmar','Preciso confirmar'],['nao','Não, preciso de outras datas']]},
+  pessoas:{type:'number',title:'Quantas pessoas vão viajar?',label:'Passageiros',min:1,max:30,def:2,hint:'Contando com você.'},
+  criancas:{type:'kids',title:'Alguma criança vai viajar?',label:'Crianças',opts:[['nao','Não'],['sim','Sim']]},
+  aereo:{type:'choice',title:'',label:'Aéreo',hint:'Podemos cotar voos, traslados e estadia extra para você.',opts:[
+    ['sim','Sim, quero cotar o aéreo'],['nao','Não, já tenho como chegar'],['avaliar','Ainda não sei']]},
+  interesse:{type:'choice',title:'Quando você pretende fechar a viagem?',label:'Prazo para fechamento',opts:[
+    ['imediato','O quanto antes'],['7dias','Nos próximos 7 dias'],['30dias','Nos próximos 30 dias'],['pesquisando','Ainda estou pesquisando']]},
+  pagamento:{type:'choice',title:'Como prefere pagar?',label:'Forma de pagamento',opts:[
+    ['pix','Pix / à vista'],['cartao','Cartão de crédito parcelado'],['boleto','Boleto, quando disponível'],['condicoes','Quero conhecer as condições']]},
+  investimento:{type:'choice',title:'O valor da oferta está dentro do seu planejamento?',label:'Capacidade de investimento',ref:true,opts:[
+    ['sim','Sim, está dentro do orçamento'],['parcelar','Sim, se conseguir parcelar'],['mais','Posso investir um pouco mais'],['avaliar','Preciso avaliar']]},
+  orcamento:{type:'text',title:'Qual sua previsão de investimento?',label:'Previsão de investimento',field:'Valor aproximado (opcional)',ph:'Ex.: R$ 15.000 para o casal',hint:'Um valor aproximado ajuda a montar a proposta certa.',optional:true},
+  cidade:{type:'text',title:'Em qual cidade você mora?',label:'Cidade',field:'Cidade',ph:'Ex.: São Paulo – SP',ac:'address-level2',hint:'Para sugerirmos o melhor aeroporto de embarque.'},
+  contato:{type:'contact',title:'Para quem enviamos a proposta?',label:'Contato',hint:'Um consultor vai falar com você por este WhatsApp.'}
+};
+
+var oferta=null, sob=true, ans={}, idx=0, iniciou=false, enviando=false, finalizado=false, dir='fwd', modalOpen=false, lastFocus=null;
+var modal=$('#modal'), body=$('#fBody'), bNext=$('#fNext'), bBack=$('#fBack'), nav=$('#fNav'), form=$('#f');
+function draftKey(){ return 'cb_rascunho_'+(oferta?oferta.id:'x'); }
+
+function steps(){
+  var s=[];
+  if(sob) s.push('destino','quando');
+  else if(oferta.periodo) s.push('datas');
+  s.push('pessoas','criancas');
+  if(!sob && oferta.perguntarAereo) s.push('aereo');
+  s.push('interesse','pagamento');
+  s.push(!sob && oferta.preco ? 'investimento' : 'orcamento');
+  s.push('cidade','contato');
+  return s;
+}
+function optLabel(key,v){var o=Q[key].opts||[]; for(var i=0;i<o.length;i++) if(o[i][0]===v) return o[i][1]; return v||''}
+
+/* painel de detalhes do pacote (lado esquerdo do formulário) */
+function renderInfo(){
+  var o=oferta, h='', imgs=(o.imagens||[]).slice(0,3);
+  if(imgs.length) h+='<div class="mi-gal">'+imgs.map(function(m,i){return '<figure><img src="'+esc(m.src)+'" alt="'+esc(m.legenda||o.titulo)+'" width="900" height="600"'+(m.credito?' title="Foto: '+esc(m.credito)+'"':'')+'>'+(m.legenda?'<figcaption>'+esc(m.legenda)+'</figcaption>':'')+'</figure>'}).join('')+'</div>';
+  h+='<div class="mi-body">';
+  h+='<p class="kicker"><i></i>'+esc(o.etiqueta||(sob?'Roteiro personalizado':'Oferta'))+'</p>';
+  h+='<h2 id="mTitle">'+esc(o.titulo)+'</h2>';
+  if(o.subtitulo) h+='<p>'+esc(o.subtitulo)+'</p>';
+  var meta=[['Período',o.periodo],['Duração',o.noites],['Embarque',o.embarque],['Hospedagem',o.hospedagem]].filter(function(m){return m[1]});
+  if(meta.length) h+='<ul class="mi-meta">'+meta.map(function(m){return '<li><b>'+m[0]+'</b>'+esc(m[1])+'</li>'}).join('')+'</ul>';
+  var mais='';
+  if(o.inclui&&o.inclui.length) mais+='<p class="mi-sec">O que inclui</p><ul class="inclui">'+o.inclui.map(function(i){return '<li>'+esc(i)+'</li>'}).join('')+'</ul>';
+  if(o.naoInclui&&o.naoInclui.length) mais+='<p class="mi-sec">Não inclui</p><ul class="inclui nao">'+o.naoInclui.map(function(i){return '<li>'+esc(i)+'</li>'}).join('')+'</ul>';
+  if(o.preco) mais+='<div class="preco"><small>'+esc(o.precoLabel||'A partir de')+'</small><strong>'+esc(o.preco)+'</strong>'+(o.parcelamento?'<span>'+esc(o.parcelamento)+'</span>':'')+'</div>';
+  if(o.aviso) mais+='<p class="aviso">'+esc(o.aviso)+'</p>';
+  if(mais){
+    var aberto = matchMedia('(min-width:1021px)').matches;
+    h+='<details class="mi-more"'+(aberto?' open':'')+'><summary>Ver o que inclui e valores</summary>'+mais+'</details>';
+  }
+  if(sob) h+='<ol class="mi-steps"><li><b>01</b>Conte destino, datas e quem vai com você.</li><li><b>02</b>Um consultor recebe seu perfil.</li><li><b>03</b>Continue pelo WhatsApp e receba sua proposta.</li></ol>';
+  h+='</div>';
+  $('#mInfo').innerHTML=h;
+  $('#mInfo').scrollTop=0;
+}
+
+function progress(st, done){
+  var segs=$('#segs'), total=st.length;
+  if(segs.children.length!==total) segs.innerHTML=new Array(total+1).join('<i></i>');
+  $$('i',segs).forEach(function(s,i){ s.classList.toggle('on', done || i<=idx); });
+  segs.setAttribute('aria-valuenow', done?100:Math.round(idx/total*100));
+}
+
+function render(focus){
+  var st=steps(), key=st[idx], q=Q[key], total=st.length, h='';
+  $('#fStep').textContent=('0'+(idx+1)).slice(-2)+' / '+('0'+total).slice(-2);
+  progress(st);
+  bBack.style.visibility = idx===0 ? 'hidden' : 'visible';
+  bNext.innerHTML = key==='contato' ? 'Enviar e ir ao WhatsApp <span class="arw" aria-hidden="true">→</span>' : 'Avançar <span class="arw" aria-hidden="true">→</span>';
+  var title = key==='datas' ? 'Você tem disponibilidade para viajar de '+oferta.periodo+'?'
+            : key==='aereo' ? 'Precisa de passagem aérea até '+(oferta.embarque||'o embarque')+'?'
+            : q.title;
+  h += '<div class="slide'+(dir==='back'?' back':'')+'"><h4 id="qTitle" tabindex="-1">'+esc(title)+(q.optional?'':' <span class="req" aria-hidden="true">*</span>')+'</h4>';
+  if(q.hint) h += '<p class="hint">'+esc(q.hint)+'</p>';
+  if(q.ref && oferta.preco) h += '<p class="ref">Valor de referência: <b>'+esc(oferta.preco)+'</b>'+(oferta.precoLabel?' ('+esc(oferta.precoLabel.toLowerCase())+')':'')+(oferta.parcelamento?' · '+esc(oferta.parcelamento):'')+'</p>';
+  if(q.type==='choice' || q.type==='kids'){
+    h += '<div class="opts" role="radiogroup" aria-labelledby="qTitle">';
+    q.opts.forEach(function(o,i){
+      h += '<button type="button" class="opt" role="radio" data-v="'+o[0]+'" aria-checked="'+(ans[key]===o[0])+'"><span class="k" aria-hidden="true">'+String.fromCharCode(65+i)+'</span>'+esc(o[1])+'</button>';
+    });
+    h += '</div>';
+    if(q.type==='kids') h += '<div class="field" id="kidsField"'+(ans.criancas==='sim'?'':' hidden')+'><label for="kidsAges">Idade das crianças *</label><input id="kidsAges" type="text" placeholder="Ex.: 4 e 9 anos" value="'+esc(ans.criancasIdades||'')+'"></div>';
+  }
+  if(q.type==='number'){
+    var v = ans[key] || q.def; ans[key]=v;
+    h += '<div class="stepper"><button type="button" data-d="-1" aria-label="Diminuir">−</button><output id="numOut" aria-live="polite" aria-label="Quantidade de pessoas">'+v+'</output><button type="button" data-d="1" aria-label="Aumentar">+</button></div>';
+  }
+  if(q.type==='text'){
+    h += '<div class="field"><label for="txt">'+esc(q.field)+(q.optional?'':' *')+'</label><input id="txt" type="text" '+(q.optional?'':'required ')+'autocomplete="'+(q.ac||'off')+'" placeholder="'+esc(q.ph||'')+'" value="'+esc(ans[key]||'')+'" aria-describedby="err"></div>';
+  }
+  if(q.type==='contact'){
+    h += '<div class="field"><label for="nome">Nome completo *</label><input id="nome" type="text" required autocomplete="name" placeholder="Seu nome" value="'+esc(ans.nome||'')+'" aria-describedby="err"></div>'+
+         '<div class="field"><label for="fone">WhatsApp com DDD *</label><input id="fone" type="tel" required inputmode="tel" autocomplete="tel-national" placeholder="(11) 99999-9999" value="'+esc(ans.whatsapp||'')+'" aria-describedby="err"></div>'+
+         '<div class="field"><label for="email">E-mail (opcional)</label><input id="email" type="email" autocomplete="email" inputmode="email" placeholder="voce@email.com" value="'+esc(ans.email||'')+'"></div>'+
+         '<label class="check"><input type="checkbox" id="lgpd"'+(ans.lgpd?' checked':'')+'> <span>Autorizo a Cobalth Turismo a usar estes dados para entrar em contato sobre esta viagem.</span></label>';
+  }
+  h += '<p class="err" id="err" role="alert"></p></div>';
+  body.innerHTML = h;
+
+  $$('.opt',body).forEach(function(b){
+    b.addEventListener('click',function(){
+      ans[key]=b.getAttribute('data-v');
+      $$('.opt',body).forEach(function(x){x.setAttribute('aria-checked',x===b)});
+      save();
+      if(q.type==='kids'){
+        var kf=$('#kidsField'); kf.hidden = ans.criancas!=='sim';
+        if(!kf.hidden){ $('#kidsAges').focus(); return; }
+      }
+      setTimeout(next,240);
+    });
+  });
+  $$('.stepper button',body).forEach(function(b){
+    b.addEventListener('click',function(){
+      var n=(+ans[key]||q.def)+(+b.getAttribute('data-d'));
+      ans[key]=Math.max(q.min,Math.min(q.max,n)); $('#numOut').textContent=ans[key]; save();
+    });
+  });
+  var fone=$('#fone',body);
+  if(fone) fone.addEventListener('input',function(){ fone.value=maskPhone(fone.value); });
+  if(focus!==false){
+    var first = $('input:not([type=checkbox])',body);
+    if(first && q.type!=='kids') first.focus({preventScroll:true}); else $('#qTitle').focus({preventScroll:true});
+  }
+}
+
+function maskPhone(v){
+  var d=v.replace(/\D/g,'').slice(0,11);
+  if(d.length<=2) return d.length?'('+d:'';
+  if(d.length<=6) return '('+d.slice(0,2)+') '+d.slice(2);
+  if(d.length<=10) return '('+d.slice(0,2)+') '+d.slice(2,6)+'-'+d.slice(6);
+  return '('+d.slice(0,2)+') '+d.slice(2,7)+'-'+d.slice(7);
+}
+function fail(msg, el){ $('#err').textContent=msg; if(el){ el.setAttribute('aria-invalid','true'); el.focus(); } return false; }
+function collect(){
+  var key=steps()[idx], q=Q[key];
+  if(q.type==='text'){ ans[key]=$('#txt').value.trim(); }
+  if(key==='criancas' && $('#kidsAges')) ans.criancasIdades=$('#kidsAges').value.trim();
+  if(q.type==='contact'){ ans.nome=$('#nome').value.trim(); ans.whatsapp=$('#fone').value.trim(); ans.email=$('#email').value.trim(); ans.lgpd=$('#lgpd').checked; }
+}
+function validate(){
+  var key=steps()[idx], q=Q[key];
+  $$('[aria-invalid]',body).forEach(function(e){e.removeAttribute('aria-invalid')});
+  if((q.type==='choice'||q.type==='kids') && !ans[key]) return fail('Escolha uma das opções para continuar.');
+  if(key==='criancas' && ans.criancas==='sim' && !ans.criancasIdades) return fail('Informe a idade das crianças.', $('#kidsAges'));
+  if(q.type==='text' && !q.optional && ans[key].length<2) return fail('Preencha este campo para continuar.', $('#txt'));
+  if(q.type==='contact'){
+    if(ans.nome.split(/\s+/).filter(Boolean).length<2) return fail('Informe nome e sobrenome.', $('#nome'));
+    var d=ans.whatsapp.replace(/\D/g,'');
+    if(d.length<10 || d.length>11) return fail('Informe um WhatsApp válido com DDD.', $('#fone'));
+    if(ans.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(ans.email)) return fail('Confira o e-mail (ou deixe em branco).', $('#email'));
+    if(!ans.lgpd) return fail('Para continuar, marque a autorização de contato.', $('#lgpd'));
+  }
+  return true;
+}
+function save(){ store(draftKey(), ans); }
+function next(){
+  if(enviando || finalizado || !modalOpen) return;
+  collect();
+  if(!validate()) return;
+  save();
+  if(!iniciou){ iniciou=true; track('InitiateCheckout','inicio_formulario',{oferta:oferta.id}); }
+  if(idx>=steps().length-1) return finish();
+  idx++; dir='fwd'; render();
+  if(matchMedia('(max-width:1020px)').matches) $('.m-form').scrollIntoView({block:'start'});
+}
+form.addEventListener('submit',function(e){ e.preventDefault(); next(); });
+bBack.addEventListener('click',function(){ if(idx>0){ collect(); save(); idx--; dir='back'; render(); } });
+
+/* ---------- abrir / fechar o formulário de cada oferta ---------- */
+function urlFor(id){
+  var p=new URLSearchParams(location.search);
+  if(id) p.set('oferta',id); else p.delete('oferta');
+  p.delete('destino');
+  var s=p.toString(); return location.pathname+(s?'?'+s:'');
+}
+function openForm(id, opts){
+  opts=opts||{};
+  var o=findOffer(id); if(!o) return;
+  oferta=o; sob=(o.id===SOB_MEDIDA.id);
+  ans = store(draftKey()) || {};
+  if(opts.destino){ ans.destino=opts.destino; }
+  idx=0; dir='fwd'; iniciou=false; enviando=false; finalizado=false;
+  bNext.disabled=false; nav.style.display='';
+  $('#fTitleCtx').textContent=o.titulo;
+  renderInfo(); render(false);
+  if(!modalOpen){
+    lastFocus=document.activeElement;
+    modal.classList.add('on'); modal.setAttribute('aria-hidden','false');
+    document.documentElement.style.overflow='hidden';
+    modalOpen=true;
+  }
+  $('.m-panel').scrollTop=0;
+  setTimeout(function(){ var f=$('input:not([type=checkbox])',body); (f||$('#qTitle')).focus({preventScroll:true}); },50);
+  if(!opts.fromUrl) history.pushState({mcb:o.id}, '', urlFor(o.id));
+  track('ViewContent','abrir_formulario',{oferta:o.id});
+}
+function hideForm(){
+  if(!modalOpen) return;
+  modal.classList.remove('on'); modal.setAttribute('aria-hidden','true');
+  document.documentElement.style.overflow='';
+  modalOpen=false;
+  if(lastFocus && lastFocus.focus) lastFocus.focus({preventScroll:true});
+}
+function closeForm(){
+  if(history.state && history.state.mcb) history.back();          // volta a URL e dispara popstate
+  else { hideForm(); history.replaceState(null,'',urlFor(null)); }  // chegou direto pelo link da oferta
+}
+window.addEventListener('popstate',function(){
+  var id=new URLSearchParams(location.search).get('oferta');
+  if(id && findOffer(id)) openForm(id,{fromUrl:true}); else hideForm();
+});
+$$('[data-close]').forEach(function(b){ b.addEventListener('click',closeForm); });
+document.addEventListener('keydown',function(e){
+  if(!modalOpen) return;
+  if(e.key==='Escape'){ closeForm(); return; }
+  if(e.key==='Tab'){ // mantém o foco dentro do formulário
+    var f=$$('button:not([disabled]),[href],input,summary,[tabindex]:not([tabindex="-1"])',$('.m-panel')).filter(function(x){return x.offsetParent!==null});
+    if(!f.length) return;
+    if(e.shiftKey && document.activeElement===f[0]){ e.preventDefault(); f[f.length-1].focus(); }
+    else if(!e.shiftKey && document.activeElement===f[f.length-1]){ e.preventDefault(); f[0].focus(); }
+  }
+});
+document.addEventListener('click',function(e){
+  var b=e.target.closest && e.target.closest('[data-open]'); if(!b) return;
+  e.preventDefault(); openForm(b.getAttribute('data-open'),{destino:b.getAttribute('data-dest')||''});
+});
+
+/* ---------- classificação do lead ---------- */
+function classify(a){
+  var rapido = a.interesse==='imediato' || a.interesse==='7dias';
+  if(a.interesse==='pesquisando' || a.datas==='nao') return 'FRIO';
+  if(rapido && a.investimento!=='avaliar' && a.datas!=='confirmar') return 'QUENTE';
+  return 'MORNO';
+}
+
+/* ---------- envio para a planilha ----------
+   O lead entra numa fila no navegador ANTES do envio e só sai dela quando a planilha
+   confirma ({"ok":true}). O Apps Script do Google às vezes trava uma requisição por minutos;
+   nesse caso o lead é reenviado sozinho: a cada 20 s com a página aberta, na próxima visita
+   e ao fechar a aba (sendBeacon). O Apps Script ignora protocolo repetido, então reenviar nunca duplica linha. */
+var FILA='cb_leads_pendentes';
+function fila(){ return store(FILA)||[]; }
+function enfileira(l){ var p=fila().filter(function(x){return x.id!==l.id}); p.push(l); store(FILA,p); }
+function confirma(id){ store(FILA, fila().filter(function(x){return x.id!==id})); }
+function post(lead){
+  if(!CONFIG.LEAD_ENDPOINT || !window.fetch) return Promise.reject(new Error('sem endpoint'));
+  var ac = window.AbortController ? new AbortController() : null;
+  var to = setTimeout(function(){ if(ac) ac.abort(); }, 12000);   // trava → desiste desta tentativa; a fila tenta de novo em 20 s
+  return fetch(CONFIG.LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(lead),redirect:'follow',signal:ac?ac.signal:undefined})
+    .then(function(r){ return r.json(); })
+    .then(function(j){ clearTimeout(to); if(!j || !j.ok) throw new Error((j&&j.erro)||'resposta inválida'); confirma(lead.id); return j; },
+          function(e){ clearTimeout(to); throw e; });
+}
+var enviandoFila=false;
+function flush(){
+  var pend=fila(); if(!pend.length || !CONFIG.LEAD_ENDPOINT || enviandoFila) return;
+  enviandoFila=true;
+  var chain=Promise.resolve();
+  pend.forEach(function(l){ chain=chain.then(function(){ return post(l).catch(function(){}); }); });
+  chain.then(function(){ enviandoFila=false; });
+}
+flush(); window.addEventListener('online',flush);
+setInterval(function(){ if(fila().length) flush(); }, 20000);
+// ao sair da página com lead ainda não confirmado: última tentativa que o navegador entrega mesmo com a aba fechando
+window.addEventListener('pagehide',function(){
+  if(!CONFIG.LEAD_ENDPOINT || !navigator.sendBeacon) return;
+  fila().forEach(function(l){ try{ navigator.sendBeacon(CONFIG.LEAD_ENDPOINT, new Blob([JSON.stringify(l)],{type:'text/plain;charset=utf-8'})); }catch(e){} });
+});
+
+function finish(){
+  enviando=true; bNext.disabled=true; bNext.textContent='Enviando…';
+  var now=new Date(), cls=classify(ans), o=oferta;
+  var lead={
+    id: cls.charAt(0)+'-'+now.getTime().toString(36).toUpperCase().slice(-6),
+    data_hora: now.toLocaleString('pt-BR'),
+    classificacao: cls,
+    oferta: o.titulo, oferta_id: o.id,
+    nome: ans.nome, whatsapp: ans.whatsapp, email: ans.email||'', cidade: ans.cidade||'',
+    destino: sob ? (ans.destino||'') : o.titulo,
+    periodo: sob ? (ans.quando||'') : (o.periodo ? o.periodo+' — '+optLabel('datas',ans.datas) : ''),
+    pessoas: ans.pessoas,
+    criancas: ans.criancas==='sim' ? 'Sim ('+ans.criancasIdades+')' : 'Não',
+    aereo: ans.aereo ? optLabel('aereo',ans.aereo) : '',
+    prazo: optLabel('interesse',ans.interesse),
+    pagamento: optLabel('pagamento',ans.pagamento),
+    investimento: !sob && o.preco ? optLabel('investimento',ans.investimento) : (ans.orcamento||'Não informado'),
+    utm_source: params0.get('utm_source')||'', utm_medium: params0.get('utm_medium')||'',
+    utm_campaign: params0.get('utm_campaign')||'', utm_content: params0.get('utm_content')||'', utm_term: params0.get('utm_term')||'',
+    pagina: location.href.split('#')[0],
+    hp: $('#hp').value
+  };
+  enfileira(lead);                       // fica guardado até a planilha confirmar
+  var done=function(){ success(lead); };
+  var t=setTimeout(done,8000);           // não prende a pessoa: segue para o WhatsApp e o reenvio continua em segundo plano
+  post(lead).catch(function(){}).then(function(){ clearTimeout(t); done(); });
+  track('Lead','generate_lead',{oferta:lead.oferta_id,classificacao:cls});
+}
+
+function waLink(lead){
+  var msg='Olá, '+CONFIG.EMPRESA+'! Sou '+lead.nome+' e acabei de preencher o formulário.\n'+
+    '✈️ '+(sob?'Destino: '+lead.destino:'Oferta: '+lead.oferta)+'\n'+
+    (lead.periodo?'📅 Período: '+lead.periodo+'\n':'')+
+    '👥 Pessoas: '+lead.pessoas+'\n'+
+    (lead.aereo?'🛫 Aéreo: '+lead.aereo+'\n':'')+
+    'Protocolo: '+lead.id;
+  return 'https://wa.me/'+CONFIG.WHATSAPP.replace(/\D/g,'')+'?text='+encodeURIComponent(msg);
+}
+
+function success(lead){
+  if(finalizado) return; finalizado=true; enviando=false;
+  try{ localStorage.removeItem(draftKey()); }catch(e){}
+  $('#fStep').textContent='✓ Confirmado';
+  progress(steps(), true);
+  nav.style.display='none';
+  var primeiro=esc((lead.nome||'').split(' ')[0]);
+  body.innerHTML='<div class="ok slide">'+
+    '<div class="ok-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>'+
+    '<h4 id="qTitle" tabindex="-1">Tudo certo, '+primeiro+'!</h4>'+
+    '<p>Recebemos suas informações sobre <strong>'+esc(lead.oferta)+'</strong>. Toque abaixo para continuar com um consultor da Cobalth pelo WhatsApp.</p>'+
+    (CONFIG.WHATSAPP
+      ? '<a class="btn btn-wa" id="waBtn" href="'+esc(waLink(lead))+'" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2z"/></svg>Continuar no WhatsApp</a>'
+      : '<p class="err">WhatsApp da agência ainda não configurado (CONFIG.WHATSAPP).</p>')+
+    '<p class="small">Protocolo do atendimento: <strong>'+esc(lead.id)+'</strong></p>'+
+  '</div>';
+  $('#qTitle').focus({preventScroll:true});
+  var wa=$('#waBtn');
+  if(wa) wa.addEventListener('click',function(){ track('Contact','clique_whatsapp',{oferta:lead.oferta_id}); });
+}
+
+/* ---------- chegada por link direto (?oferta=… ou ?destino=…) ---------- */
+(function(){
+  var id=params0.get('oferta'), dest=params0.get('destino');
+  if(id && findOffer(id)) openForm(id,{fromUrl:true});
+  else if(dest) openForm('sob-medida',{fromUrl:true, destino:dest.slice(0,80)});
+})();
+})();
+</script>
+</body>
+</html>
